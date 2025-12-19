@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+.color {
+  color: red;
+}
+.hidden {
+  display: none;
+}
+.block {
+  display: block;
+}

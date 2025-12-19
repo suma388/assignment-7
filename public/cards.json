@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "Rare vintage cameras from 1970s. All fully functional with original accessories.",
+    "currentBidPrice": 450.75,
+    "timeLeft": "2h 30m",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/93p6hbCk/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "Air Jordan 1 Chicago, never worn, original box included. Size 10.",
+    "currentBidPrice": 850.0,
+    "timeLeft": "11 Days",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/vvg21dd8/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "19th century hand-carved wooden chair. Excellent condition.",
+    "currentBidPrice": 320.5,
+    "timeLeft": "3 Days",
+    "bidsCount": 8,
+    "image": "https://i.ibb.co.com/0VJHqYxr/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner 16610",
+    "description": "Brand new smart watch with all features. Unopened box.",
+    "currentBidPrice": 299.99,
+    "timeLeft": "24 Hours",
+    "bidsCount": 15,
+    "image": "https://i.ibb.co.com/jvqGsChz/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "description": "High-end gaming laptop, 16GB RAM, 1TB SSD. Used for 3 months.",
+    "currentBidPrice": 1450.25,
+    "timeLeft": "10 Days",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/fzFjXNGd/Bid6-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "Original oil painting by local artist. Frame included.",
+    "currentBidPrice": 275.8,
+    "timeLeft": "2 Days",
+    "bidsCount": 6,
+    "image": "https://i.ibb.co.com/C3ppqDfj/Bid5-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Banksy Original Screen Print",
+    "description": "Collection of 30 classic rock vinyl records from 70s-80s.",
+    "currentBidPrice": 180.4,
+    "timeLeft": "5 Days",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co.com/0yYtj5NB/Bid7-min.png"
+  },
+  {
+    "id": 8,
+    "title": "Professional DSLR Camera",
+    "description": "Nikon D850 with lens kit. Low shutter count, like new.",
+    "currentBidPrice": 1950.6,
+    "timeLeft": "5h 40m",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/jvqGsChz/Bid4-min.png"
+  },
+  {
+    "id": 9,
+    "title": "Designer Leather Bag",
+    "description": "Genuine leather handbag, limited edition. Never used.",
+    "currentBidPrice": 420.3,
+    "timeLeft": "1 Day",
+    "bidsCount": 11,
+    "image": "https://i.ibb.co.com/93p6hbCk/Bid1-min.png"
+  },
+  {
+    "id": 10,
+    "title": "Mountain Bike Pro",
+    "description": "Carbon frame mountain bike. Used only few times.",
+    "currentBidPrice": 1250.9,
+    "timeLeft": "6 Days",
+    "bidsCount": 7,
+    "image": "https://i.ibb.co.com/0yYtj5NB/Bid7-min.png"
+  }
+]
